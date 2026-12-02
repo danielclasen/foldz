@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.2](https://github.com/danielclasen/foldz/compare/v0.3.1...v0.3.2) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** update pin-project-lite to 0.2.19 ([#25](https://github.com/danielclasen/foldz/issues/25)) ([aaec5f5](https://github.com/danielclasen/foldz/commit/aaec5f5c7c0a6017d9b6019702847b2eae2e7f79))
+
 ## [0.3.1](https://github.com/danielclasen/foldz/compare/v0.3.0...v0.3.1) (2026-11-26)
 
 
