@@ -1189,7 +1189,7 @@ dependencies = [
 [[package]]
 name = "mxl"
 version = "0.1.0"
-source = "git+https://github.com/dmf-mxl/mxl?rev=8f3f1096e804bfb822eb959cdf2fc23199a7d15d#8f3f1096e804bfb822eb959cdf2fc23199a7d15d"
+source = "git+https://github.com/dmf-mxl/mxl?tag=v1.1.0#8f3f1096e804bfb822eb959cdf2fc23199a7d15d"
 dependencies = [
  "libloading",
  "mxl-sys",
@@ -1202,7 +1202,7 @@ dependencies = [
 [[package]]
 name = "mxl-sys"
 version = "0.1.0"
-source = "git+https://github.com/dmf-mxl/mxl?rev=8f3f1096e804bfb822eb959cdf2fc23199a7d15d#8f3f1096e804bfb822eb959cdf2fc23199a7d15d"
+source = "git+https://github.com/dmf-mxl/mxl?tag=v1.1.0#8f3f1096e804bfb822eb959cdf2fc23199a7d15d"
 dependencies = [
  "bindgen",
  "cmake",
@@ -1731,8 +1731,8 @@ dependencies = [
 
 [[package]]
 name = "samplez"
-version = "0.28.0"
-source = "git+https://github.com/danielclasen/samplez?tag=v0.28.0#9416cb2844c0faa07d08b45dd70f22ae89336eb1"
+version = "0.28.3"
+source = "git+https://github.com/danielclasen/samplez?tag=v0.28.3#ab88b00ddb42e5a3501f7bcc73bd0d3bdeeaef3b"
 dependencies = [
  "libc",
  "mxl-sys",
@@ -1746,8 +1746,8 @@ dependencies = [
 
 [[package]]
 name = "samplez-dsp"
-version = "0.28.0"
-source = "git+https://github.com/danielclasen/samplez?tag=v0.28.0#9416cb2844c0faa07d08b45dd70f22ae89336eb1"
+version = "0.28.3"
+source = "git+https://github.com/danielclasen/samplez?tag=v0.28.3#ab88b00ddb42e5a3501f7bcc73bd0d3bdeeaef3b"
 dependencies = [
  "libm",
  "serde",
@@ -1755,8 +1755,8 @@ dependencies = [
 
 [[package]]
 name = "samplez-mxl"
-version = "0.28.0"
-source = "git+https://github.com/danielclasen/samplez?tag=v0.28.0#9416cb2844c0faa07d08b45dd70f22ae89336eb1"
+version = "0.28.3"
+source = "git+https://github.com/danielclasen/samplez?tag=v0.28.3#ab88b00ddb42e5a3501f7bcc73bd0d3bdeeaef3b"
 dependencies = [
  "mxl",
  "mxl-sys",
@@ -1765,8 +1765,8 @@ dependencies = [
 
 [[package]]
 name = "samplez-nmos"
-version = "0.28.0"
-source = "git+https://github.com/danielclasen/samplez?tag=v0.28.0#9416cb2844c0faa07d08b45dd70f22ae89336eb1"
+version = "0.28.3"
+source = "git+https://github.com/danielclasen/samplez?tag=v0.28.3#ab88b00ddb42e5a3501f7bcc73bd0d3bdeeaef3b"
 dependencies = [
  "axum",
  "hickory-resolver",
@@ -1782,8 +1782,8 @@ dependencies = [
 
 [[package]]
 name = "samplez-service"
-version = "0.28.0"
-source = "git+https://github.com/danielclasen/samplez?tag=v0.28.0#9416cb2844c0faa07d08b45dd70f22ae89336eb1"
+version = "0.28.3"
+source = "git+https://github.com/danielclasen/samplez?tag=v0.28.3#ab88b00ddb42e5a3501f7bcc73bd0d3bdeeaef3b"
 dependencies = [
  "axum",
  "base64 0.22.1",
@@ -1879,9 +1879,9 @@ dependencies = [
 
 [[package]]
 name = "serde_json"
-version = "1.0.154"
+version = "1.0.157"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e7e9cc8b1b85264074fbcc02a88680c4096b1e47df8f739dceb03bf482f04bd6"
+checksum = "debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc"
 dependencies = [
  "itoa",
  "memchr",
