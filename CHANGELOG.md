@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.4](https://github.com/danielclasen/foldz/compare/v0.3.3...v0.3.4) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** take samplez 0.28.4 and serde 1.0.230 ([#29](https://github.com/danielclasen/foldz/issues/29)) ([8778f08](https://github.com/danielclasen/foldz/commit/8778f080a5f46265c2e36a84a29694376305d5b0))
+
 ## [0.3.3](https://github.com/danielclasen/foldz/compare/v0.3.2...v0.3.3) (2026-12-08)
 
 
