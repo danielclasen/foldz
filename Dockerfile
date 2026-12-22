@@ -1,7 +1,7 @@
 # The foldz image: the binary with file capabilities for its RT thread,
 # libmxl from the samplez builder it is built and tested with, and the
 # licences of everything shipped.
-FROM ghcr.io/danielclasen/samplez-builder:latest@sha256:f3856ad8d8e1dbb7124d035f31e9564a52e7d5f9f5950891419fbd58cc538fdc AS build
+FROM ghcr.io/danielclasen/samplez-builder:latest@sha256:3f6b6083580e3905c1314219e42f304cfcaed142a69ec21ce4ec671a50bb5747 AS build
 
 SHELL ["/bin/bash", "-euo", "pipefail", "-c"]
 
