@@ -17,7 +17,7 @@ env:
 
 jobs:
   ci:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -70,7 +70,7 @@ jobs:
           key: cargo-${{ hashFiles('Cargo.lock') }}-${{ env.BUILDER }}-${{ github.sha }}
 
   image:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -105,7 +105,7 @@ jobs:
   # The AMWA nmos-testing node suites against the foldz image, gated by
   # tests/nmos/gate.py on tests/nmos/expected.json.
   nmos:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     env:
       NMOS_TESTING: 017b7d86345a2e47ea707fc9e61c466129437c28
     steps:
@@ -150,7 +150,7 @@ jobs:
           path: nmos-results
 
   chart:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     env:
       HELM_VERSION: v4.2.2
       HELM_SHA256: 9adafecab4d406853bba163a70e9f104f47dbbf65ce24b7653bae7e36150bcb6
@@ -189,7 +189,7 @@ jobs:
         run: scripts/chart-test.sh
 
   chart-smoke:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     env:
       HELM_VERSION: v4.2.2
       HELM_SHA256: 9adafecab4d406853bba163a70e9f104f47dbbf65ce24b7653bae7e36150bcb6
