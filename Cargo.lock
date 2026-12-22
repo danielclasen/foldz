@@ -1731,8 +1731,8 @@ dependencies = [
 
 [[package]]
 name = "samplez"
-version = "0.28.4"
-source = "git+https://github.com/danielclasen/samplez?tag=v0.28.4#da9d61584f029c2f99a82044f89943ad17ae3407"
+version = "0.29.0"
+source = "git+https://github.com/danielclasen/samplez?tag=v0.29.0#26903b2a394e869a86b6b41f3f84723cd1255f22"
 dependencies = [
  "libc",
  "mxl-sys",
@@ -1746,8 +1746,8 @@ dependencies = [
 
 [[package]]
 name = "samplez-dsp"
-version = "0.28.4"
-source = "git+https://github.com/danielclasen/samplez?tag=v0.28.4#da9d61584f029c2f99a82044f89943ad17ae3407"
+version = "0.29.0"
+source = "git+https://github.com/danielclasen/samplez?tag=v0.29.0#26903b2a394e869a86b6b41f3f84723cd1255f22"
 dependencies = [
  "libm",
  "serde",
@@ -1755,8 +1755,8 @@ dependencies = [
 
 [[package]]
 name = "samplez-mxl"
-version = "0.28.4"
-source = "git+https://github.com/danielclasen/samplez?tag=v0.28.4#da9d61584f029c2f99a82044f89943ad17ae3407"
+version = "0.29.0"
+source = "git+https://github.com/danielclasen/samplez?tag=v0.29.0#26903b2a394e869a86b6b41f3f84723cd1255f22"
 dependencies = [
  "mxl",
  "mxl-sys",
@@ -1765,8 +1765,8 @@ dependencies = [
 
 [[package]]
 name = "samplez-nmos"
-version = "0.28.4"
-source = "git+https://github.com/danielclasen/samplez?tag=v0.28.4#da9d61584f029c2f99a82044f89943ad17ae3407"
+version = "0.29.0"
+source = "git+https://github.com/danielclasen/samplez?tag=v0.29.0#26903b2a394e869a86b6b41f3f84723cd1255f22"
 dependencies = [
  "axum",
  "hickory-resolver",
@@ -1782,8 +1782,8 @@ dependencies = [
 
 [[package]]
 name = "samplez-service"
-version = "0.28.4"
-source = "git+https://github.com/danielclasen/samplez?tag=v0.28.4#da9d61584f029c2f99a82044f89943ad17ae3407"
+version = "0.29.0"
+source = "git+https://github.com/danielclasen/samplez?tag=v0.29.0#26903b2a394e869a86b6b41f3f84723cd1255f22"
 dependencies = [
  "axum",
  "base64 0.22.1",
@@ -2712,9 +2712,9 @@ dependencies = [
 
 [[package]]
 name = "xxhash-rust"
-version = "0.8.15"
+version = "0.8.21"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fdd20c5420375476fbd4394763288da7eb0cc0b8c11deed431a91562af7335d3"
+checksum = "40de123dbb523ebcc00d61ec01840ad192578afc378d859f3429caa38308fad5"
 
 [[package]]
 name = "yasna"
