@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.7](https://github.com/danielclasen/foldz/compare/v0.3.6...v0.3.7) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** update ghcr.io/danielclasen/samplez-builder:latest docker digest to 3f6b608 ([#46](https://github.com/danielclasen/foldz/issues/46)) ([ad51701](https://github.com/danielclasen/foldz/commit/ad51701660a4c53dd4cbc06cb5de0f5dd912f87e))
+* **deps:** update rust crate tracing-subscriber to v0.3.24 ([#47](https://github.com/danielclasen/foldz/issues/47)) ([efb46de](https://github.com/danielclasen/foldz/commit/efb46de5a63e8730cdfaf68f231d15d2682aefd3))
+
 ## [0.3.6](https://github.com/danielclasen/foldz/compare/v0.3.5...v0.3.6) (2026-12-22)
 
 
