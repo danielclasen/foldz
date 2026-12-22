@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.3.5](https://github.com/danielclasen/foldz/compare/v0.3.4...v0.3.5) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** update ghcr.io/danielclasen/samplez-builder:latest docker digest to 192a744 ([#35](https://github.com/danielclasen/foldz/issues/35)) ([20cd901](https://github.com/danielclasen/foldz/commit/20cd9017e8b511f741bf6549518cb08fcf3b4567))
+* **deps:** update ghcr.io/danielclasen/samplez-builder:latest docker digest to f3856ad ([#38](https://github.com/danielclasen/foldz/issues/38)) ([16ea96a](https://github.com/danielclasen/foldz/commit/16ea96aa9246d554b9a303aaf8f9ca214d994abb))
+* **deps:** update quay.io/oauth2-proxy/oauth2-proxy docker tag to v7.15.6 ([#39](https://github.com/danielclasen/foldz/issues/39)) ([80d8797](https://github.com/danielclasen/foldz/commit/80d8797864ba7f157baba7bfa62625c4ec6b4671))
+
 ## [0.3.4](https://github.com/danielclasen/foldz/compare/v0.3.3...v0.3.4) (2026-12-09)
 
 
