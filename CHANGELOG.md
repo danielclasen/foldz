@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.6](https://github.com/danielclasen/foldz/compare/v0.3.5...v0.3.6) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** update debian docker tag to trixie-20261123 ([#41](https://github.com/danielclasen/foldz/issues/41)) ([f3a63cc](https://github.com/danielclasen/foldz/commit/f3a63cca0d5e50b595abdf343bd80f862617cbf4))
+* **deps:** update samplez to v0.29.0 ([#44](https://github.com/danielclasen/foldz/issues/44)) ([d744dac](https://github.com/danielclasen/foldz/commit/d744dacd85d39429c1d5295480e1f07cc994ef81))
+
 ## [0.3.5](https://github.com/danielclasen/foldz/compare/v0.3.4...v0.3.5) (2026-12-22)
 
 
