@@ -12,8 +12,8 @@ set -euo pipefail
 
 image=${1:?usage: scripts/chart-smoke.sh <repository>:<tag> of a local image}
 cluster=${KIND_CLUSTER:-foldz-smoke}
-# The node image of kind v0.32.0.
-node_image=kindest/node:v1.36.1@sha256:3489c7674813ba5d8b1a9977baea8a6e553784dab7b84759d1014dbd78f7ebd5
+# The node image of kind v0.33.0.
+node_image=kindest/node:v1.37.0@sha256:a1ed56cfb0e7b93589bdf97c8cd566405a265939e3620fc4f5de89adff580ae5
 chart=charts/foldz
 ns=foldz
 domain=/dev/shm/mxl/a
