@@ -185,7 +185,13 @@ jobs:
         run: |
           helm package charts/foldz --destination dist
           helm registry login ghcr.io --username "$GITHUB_ACTOR" --password-stdin <<<"$GITHUB_TOKEN"
-          helm push "dist/foldz-$VERSION.tgz" "$CHARTS"
+          # ghcr.io can answer "not found" to the tag of a manifest pushed just
+          # before; pushing the same chart again is safe.
+          for wait in 10 30 0; do
+            helm push "dist/foldz-$VERSION.tgz" "$CHARTS" && break
+            [ "$wait" != 0 ] || exit 1
+            sleep "$wait"
+          done
           helm registry logout ghcr.io
       # Workflow logs are no evidence the published artefact is right.
       - name: Pull the published chart and render it
