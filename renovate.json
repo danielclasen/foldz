@@ -175,6 +175,21 @@
       "semanticCommitScope": "deps"
     },
     {
+      "description": "samplez pins these crates exactly and cargo resolves one version of each, so a pin here moves only with a samplez tag that moves it, in the samplez PR. Keep the list to what samplez pins with =",
+      "matchManagers": [
+        "cargo"
+      ],
+      "matchPackageNames": [
+        "axum",
+        "futures-util",
+        "libc",
+        "serde",
+        "serde_json",
+        "tokio"
+      ],
+      "enabled": false
+    },
+    {
       "description": "Crates only tests use ship nothing, so they cut no release. tokio and futures-util are also normal dependencies and stay with those, since both entries must name the same exact version",
       "matchManagers": [
         "cargo"
