@@ -1671,8 +1671,8 @@ dependencies = [
 
 [[package]]
 name = "samplez"
-version = "0.30.0"
-source = "git+https://github.com/danielclasen/samplez?tag=v0.30.0#e44b673f7ef70b40408b1c4592d86bf39fdf993a"
+version = "0.31.0"
+source = "git+https://github.com/danielclasen/samplez?tag=v0.31.0#63a73089864a5db4f96c43e5ef34eff7f3365763"
 dependencies = [
  "libc",
  "mxl-sys",
@@ -1686,8 +1686,8 @@ dependencies = [
 
 [[package]]
 name = "samplez-dsp"
-version = "0.30.0"
-source = "git+https://github.com/danielclasen/samplez?tag=v0.30.0#e44b673f7ef70b40408b1c4592d86bf39fdf993a"
+version = "0.31.0"
+source = "git+https://github.com/danielclasen/samplez?tag=v0.31.0#63a73089864a5db4f96c43e5ef34eff7f3365763"
 dependencies = [
  "libm",
  "serde",
@@ -1695,8 +1695,8 @@ dependencies = [
 
 [[package]]
 name = "samplez-mxl"
-version = "0.30.0"
-source = "git+https://github.com/danielclasen/samplez?tag=v0.30.0#e44b673f7ef70b40408b1c4592d86bf39fdf993a"
+version = "0.31.0"
+source = "git+https://github.com/danielclasen/samplez?tag=v0.31.0#63a73089864a5db4f96c43e5ef34eff7f3365763"
 dependencies = [
  "mxl",
  "mxl-sys",
@@ -1705,8 +1705,8 @@ dependencies = [
 
 [[package]]
 name = "samplez-nmos"
-version = "0.30.0"
-source = "git+https://github.com/danielclasen/samplez?tag=v0.30.0#e44b673f7ef70b40408b1c4592d86bf39fdf993a"
+version = "0.31.0"
+source = "git+https://github.com/danielclasen/samplez?tag=v0.31.0#63a73089864a5db4f96c43e5ef34eff7f3365763"
 dependencies = [
  "axum",
  "hickory-resolver",
@@ -1722,8 +1722,8 @@ dependencies = [
 
 [[package]]
 name = "samplez-service"
-version = "0.30.0"
-source = "git+https://github.com/danielclasen/samplez?tag=v0.30.0#e44b673f7ef70b40408b1c4592d86bf39fdf993a"
+version = "0.31.0"
+source = "git+https://github.com/danielclasen/samplez?tag=v0.31.0#63a73089864a5db4f96c43e5ef34eff7f3365763"
 dependencies = [
  "axum",
  "base64 0.23.1",
