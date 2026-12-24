@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.11](https://github.com/danielclasen/foldz/compare/v0.3.10...v0.3.11) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** update samplez to v0.31.1 ([#54](https://github.com/danielclasen/foldz/issues/54)) ([4274701](https://github.com/danielclasen/foldz/commit/4274701e886cd7ad6c69a3b668fcf92dda8e3368))
+
 ## [0.3.10](https://github.com/danielclasen/foldz/compare/v0.3.9...v0.3.10) (2026-12-24)
 
 
