@@ -492,7 +492,7 @@ dependencies = [
 
 [[package]]
 name = "foldz"
-version = "0.3.9"
+version = "0.3.10"
 dependencies = [
  "axum",
  "futures-util",

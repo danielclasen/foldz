@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.10](https://github.com/danielclasen/foldz/compare/v0.3.9...v0.3.10) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** update debian docker tag to trixie-20261218 ([#56](https://github.com/danielclasen/foldz/issues/56)) ([bd72e25](https://github.com/danielclasen/foldz/commit/bd72e253eaa83cbf468dd4e21a80f2eda5298043))
+* **deps:** update ghcr.io/danielclasen/samplez-builder:latest docker digest to 6d96335 ([#58](https://github.com/danielclasen/foldz/issues/58)) ([5b0fc3d](https://github.com/danielclasen/foldz/commit/5b0fc3dae29e14a7737fd15fd4c17360e20f9f37))
+
 ## [0.3.9](https://github.com/danielclasen/foldz/compare/v0.3.8...v0.3.9) (2026-12-23)
 
 
