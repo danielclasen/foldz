@@ -1577,9 +1577,9 @@ dependencies = [
 
 [[package]]
 name = "rustls"
-version = "0.23.48"
+version = "0.23.49"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "86c8de8f13bac4bb046743409c751e2343621c0293a805c143ede57c5c95c3f8"
+checksum = "4f50569e424c72a5b49c9f321ca3ecde65f8eb362d4e4c97d651575eb6bec11f"
 dependencies = [
  "once_cell",
  "ring",
@@ -1671,8 +1671,8 @@ dependencies = [
 
 [[package]]
 name = "samplez"
-version = "0.31.1"
-source = "git+https://github.com/danielclasen/samplez?tag=v0.31.1#51c4b4364d110a4e26d35401d5be6bfe9fd5e5cd"
+version = "0.31.4"
+source = "git+https://github.com/danielclasen/samplez?tag=v0.31.4#908e4bf4f00571c8e12de940b5d782fe9963e4c2"
 dependencies = [
  "libc",
  "mxl-sys",
@@ -1686,8 +1686,8 @@ dependencies = [
 
 [[package]]
 name = "samplez-dsp"
-version = "0.31.1"
-source = "git+https://github.com/danielclasen/samplez?tag=v0.31.1#51c4b4364d110a4e26d35401d5be6bfe9fd5e5cd"
+version = "0.31.4"
+source = "git+https://github.com/danielclasen/samplez?tag=v0.31.4#908e4bf4f00571c8e12de940b5d782fe9963e4c2"
 dependencies = [
  "libm",
  "serde",
@@ -1695,8 +1695,8 @@ dependencies = [
 
 [[package]]
 name = "samplez-mxl"
-version = "0.31.1"
-source = "git+https://github.com/danielclasen/samplez?tag=v0.31.1#51c4b4364d110a4e26d35401d5be6bfe9fd5e5cd"
+version = "0.31.4"
+source = "git+https://github.com/danielclasen/samplez?tag=v0.31.4#908e4bf4f00571c8e12de940b5d782fe9963e4c2"
 dependencies = [
  "mxl",
  "mxl-sys",
@@ -1705,10 +1705,11 @@ dependencies = [
 
 [[package]]
 name = "samplez-nmos"
-version = "0.31.1"
-source = "git+https://github.com/danielclasen/samplez?tag=v0.31.1#51c4b4364d110a4e26d35401d5be6bfe9fd5e5cd"
+version = "0.31.4"
+source = "git+https://github.com/danielclasen/samplez?tag=v0.31.4#908e4bf4f00571c8e12de940b5d782fe9963e4c2"
 dependencies = [
  "axum",
+ "futures-util",
  "hickory-resolver",
  "libc",
  "mdns-sd",
@@ -1722,8 +1723,8 @@ dependencies = [
 
 [[package]]
 name = "samplez-service"
-version = "0.31.1"
-source = "git+https://github.com/danielclasen/samplez?tag=v0.31.1#51c4b4364d110a4e26d35401d5be6bfe9fd5e5cd"
+version = "0.31.4"
+source = "git+https://github.com/danielclasen/samplez?tag=v0.31.4#908e4bf4f00571c8e12de940b5d782fe9963e4c2"
 dependencies = [
  "axum",
  "base64 0.23.1",
@@ -2130,9 +2131,9 @@ checksum = "fd3ca314f692efd6c868f8408f53fe444634a845f96c028b97d35f6a1f79f0ee"
 
 [[package]]
 name = "tokio"
-version = "1.54.1"
+version = "1.54.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b52fd3255258d26fac7264ab5a76b53c13367136dc011d3d6ad4f8ed070396a3"
+checksum = "f7702d3d4e86c25d85d951165f46c3ca888d603a63ed730268bec62f60d67312"
 dependencies = [
  "bytes",
  "libc",
