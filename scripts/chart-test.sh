@@ -13,6 +13,10 @@ crds='https://raw.githubusercontent.com/datreeio/CRDs-catalog/949aa8790a8382b195
 
 cd "$(dirname "$0")/.."
 
+# The renders share most schemas; each is downloaded once.
+schemas=$(mktemp -d)
+trap 'rm -rf "$schemas"' EXIT
+
 helm lint --strict "$chart" -f "$chart/ci/base.yaml"
 helm unittest "$chart"
 
@@ -24,7 +28,7 @@ for values in "$chart"/ci/*-values.yaml; do
   echo "== $values"
   helm template foldz "$chart" --namespace foldz \
     -f "$chart/ci/base.yaml" -f "$values" ${args[@]+"${args[@]}"} |
-    kubeconform -strict -summary \
+    kubeconform -strict -summary -cache "$schemas" \
       -kubernetes-version "$kubernetes_version" \
       -schema-location "$k8s" -schema-location "$crds"
 done
