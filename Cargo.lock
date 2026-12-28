@@ -1106,9 +1106,9 @@ checksum = "47e1ffaa40ddd1f3ed91f717a33c8c0ee23fff369e3aa8772b9605cc1d22f4c3"
 
 [[package]]
 name = "mdns-sd"
-version = "0.22.1"
+version = "0.23.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ce8fbcff05ecc0559801370d5813fb22a1ea673631c8198b6d9eee45216303d1"
+checksum = "62552fe208f2f580a1912a735a1db6e8ae1b92e1336e66b414985024f9688e66"
 dependencies = [
  "fastrand",
  "flume",
@@ -1671,8 +1671,8 @@ dependencies = [
 
 [[package]]
 name = "samplez"
-version = "0.31.6"
-source = "git+https://github.com/danielclasen/samplez?tag=v0.31.6#881fac6e4c75b189a7a2c541ccebedd17294a840"
+version = "0.31.7"
+source = "git+https://github.com/danielclasen/samplez?tag=v0.31.7#c9836703fb30e126c012dd37ae720a04a41fa8ee"
 dependencies = [
  "libc",
  "mxl-sys",
@@ -1686,8 +1686,8 @@ dependencies = [
 
 [[package]]
 name = "samplez-dsp"
-version = "0.31.6"
-source = "git+https://github.com/danielclasen/samplez?tag=v0.31.6#881fac6e4c75b189a7a2c541ccebedd17294a840"
+version = "0.31.7"
+source = "git+https://github.com/danielclasen/samplez?tag=v0.31.7#c9836703fb30e126c012dd37ae720a04a41fa8ee"
 dependencies = [
  "libm",
  "serde",
@@ -1695,8 +1695,8 @@ dependencies = [
 
 [[package]]
 name = "samplez-mxl"
-version = "0.31.6"
-source = "git+https://github.com/danielclasen/samplez?tag=v0.31.6#881fac6e4c75b189a7a2c541ccebedd17294a840"
+version = "0.31.7"
+source = "git+https://github.com/danielclasen/samplez?tag=v0.31.7#c9836703fb30e126c012dd37ae720a04a41fa8ee"
 dependencies = [
  "mxl",
  "mxl-sys",
@@ -1705,8 +1705,8 @@ dependencies = [
 
 [[package]]
 name = "samplez-nmos"
-version = "0.31.6"
-source = "git+https://github.com/danielclasen/samplez?tag=v0.31.6#881fac6e4c75b189a7a2c541ccebedd17294a840"
+version = "0.31.7"
+source = "git+https://github.com/danielclasen/samplez?tag=v0.31.7#c9836703fb30e126c012dd37ae720a04a41fa8ee"
 dependencies = [
  "axum",
  "futures-util",
@@ -1723,8 +1723,8 @@ dependencies = [
 
 [[package]]
 name = "samplez-service"
-version = "0.31.6"
-source = "git+https://github.com/danielclasen/samplez?tag=v0.31.6#881fac6e4c75b189a7a2c541ccebedd17294a840"
+version = "0.31.7"
+source = "git+https://github.com/danielclasen/samplez?tag=v0.31.7#c9836703fb30e126c012dd37ae720a04a41fa8ee"
 dependencies = [
  "axum",
  "base64 0.23.1",
