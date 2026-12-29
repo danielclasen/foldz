@@ -107,7 +107,7 @@ jobs:
   nmos:
     runs-on: ubuntu-26.04
     env:
-      NMOS_TESTING: 017b7d86345a2e47ea707fc9e61c466129437c28
+      NMOS_TESTING: a05bdb5e112bf7fe53254d3c0e26dc6ae08f1389
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
