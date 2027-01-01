@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 env:
-  BUILDER: ghcr.io/danielclasen/samplez-builder:latest@sha256:7f8b97fef7fcbe1d8e699d408d18b3a9abf87f03c8a3797ea8fb665561c3462a
+  BUILDER: ghcr.io/danielclasen/samplez-builder:latest@sha256:3b23bd5a3736d92b2ca026962f08d7939c87e98084e580645761ea76388a4bc0
 
 jobs:
   ci:
