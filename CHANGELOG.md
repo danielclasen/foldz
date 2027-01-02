@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.20](https://github.com/danielclasen/foldz/compare/v0.3.19...v0.3.20) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** update ghcr.io/danielclasen/samplez-builder:latest docker digest to ad93edf ([#81](https://github.com/danielclasen/foldz/issues/81)) ([037916c](https://github.com/danielclasen/foldz/commit/037916c2589141bc778d1469f9d96c99aa484b08))
+
 ## [0.3.19](https://github.com/danielclasen/foldz/compare/v0.3.18...v0.3.19) (2027-01-01)
 
 
